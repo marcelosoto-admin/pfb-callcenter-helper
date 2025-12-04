@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+psycopg2-binary
+msal
+snowflake-connector-python
+hubspot-api-client
+requests
